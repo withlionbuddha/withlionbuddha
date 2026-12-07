@@ -2,7 +2,7 @@
 
 @Head Notification <br>
   🩷 만나서 반가워요. (Nice To Meet YOU)   
-     취업 준비중 입니다.
+     세상에서 제일 좋은 회사로 취업 준비중 입니다.
 
   [![License Updated 2026](https://img.shields.io/badge/License-Updated%202026-0969da?style=flat-square)](./LICENSE/RESEARCH%20LICENSE)
   [![Tech Docs](https://img.shields.io/badge/Tech%20Docs-0969da?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/withlionbuddha/technical-documents)
